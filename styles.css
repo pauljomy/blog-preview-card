@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Figtree", sans-serif;
+    font-size: 1rem;
+
+    background-color: hsl(47, 88%, 63%);
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: hsl(0, 0%, 100%);
+    width: 384px;
+    height: 522px;
+    border: 1px solid black;
+    border-radius: 17px;
+    box-shadow: 8px 8px 0px black;
+}
+
+.article {
+    display: flex;
+    flex-direction: column;
+    padding: 1.4em;
+}
+
+.featured-img {
+    border-radius: 10px;
+    margin-bottom: 1.4em;
+}
+
+.tag {
+    background-color: #f4d04e;
+    align-self: flex-start;
+    padding: 0.5em 0.9em;
+    font-size: 0.875em;
+    font-weight: 700;
+    border-radius: 4px;
+    margin-bottom: 1em;
+}
+
+.published-date {
+    margin-bottom: 1em;
+    font-size: 0.875rem;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5em;
+}
+
+.excerpt {
+    color: #6b6b6b;
+    line-height: 1.35;
+    margin-bottom: 1em;
+}
+
+.auth-info {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-weight: 700;
+    font-size: 0.875rem;
+}
+
+.auth-info img {
+    width: 30px;
+}
